@@ -1,0 +1,11 @@
+{
+  "case_id": "SYN-EKRASH-001",
+  "expected_result": {
+    "status": "PASS",
+    "score": 100,
+    "checks_passed": 8,
+    "total_checks": 8,
+    "errors": 0,
+    "warnings": 0
+  }
+}

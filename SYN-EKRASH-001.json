@@ -1,0 +1,30 @@
+{
+  "case_id": "SYN-EKRASH-001",
+  "client_name": "NovaTech Demo Solutions",
+  "project_title": "AI Customer Support Reply Assistant",
+  "project_description": "An AI-powered assistant designed to help customer support teams generate clear, professional responses to common customer questions.",
+  "objectives": [
+    "Generate helpful customer support replies.",
+    "Maintain a professional communication tone.",
+    "Reduce manual response time.",
+    "Support common customer inquiries."
+  ],
+  "requirements": [
+    "Accept customer questions.",
+    "Generate relevant responses.",
+    "Use simple and understandable language.",
+    "Allow human review before sending replies."
+  ],
+  "constraints": [
+    "Synthetic demonstration data only.",
+    "No automatic replies to real customers.",
+    "Protect customer information."
+  ],
+  "deliverables": [
+    "Basic customer support assistant.",
+    "Reply generation functionality.",
+    "Simple demonstration interface."
+  ],
+  "timeline": "4 weeks",
+  "budget": "$5,000"
+}
