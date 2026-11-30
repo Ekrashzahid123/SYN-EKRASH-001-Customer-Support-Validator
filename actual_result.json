@@ -13,40 +13,51 @@
       "validation_status": "PASS",
       "score": 100,
       "generated_package": {
-        "project_overview": "AI Customer Support Reply Assistant for NovaTech Demo Solutions: An AI-powered assistant designed to help customer support teams generate clear, professional responses to common customer questions.",
+        "project_overview": "AI Customer Support Reply Assistant for NovaTech Demo Solutions: An advanced AI-powered assistant designed to assist customer support teams by generating clear, empathetic, and professional responses to inbound customer inquiries across multiple channels.",
         "objectives": [
           "Generate helpful customer support replies.",
           "Maintain a professional communication tone.",
           "Reduce manual response time.",
-          "Support common customer inquiries."
+          "Support common customer inquiries.",
+          "Improve first-contact resolution rates.",
+          "Provide support agents with context-aware response suggestions."
         ],
         "scope": [
           "Deliverable: Basic customer support assistant.",
           "Deliverable: Reply generation functionality.",
           "Deliverable: Simple demonstration interface.",
+          "Deliverable: REST API documentation and testing collection.",
+          "Deliverable: End-user agent review dashboard.",
           "Functional Scope: Accept customer questions.",
           "Functional Scope: Generate relevant responses.",
           "Functional Scope: Use simple and understandable language.",
-          "Functional Scope: Allow human review before sending replies."
+          "Functional Scope: Allow human review before sending replies.",
+          "Functional Scope: Classify inquiries by sentiment and category.",
+          "Functional Scope: Support template-based canned responses with dynamic personalization."
         ],
         "requirements": [
           "Accept customer questions.",
           "Generate relevant responses.",
           "Use simple and understandable language.",
-          "Allow human review before sending replies."
+          "Allow human review before sending replies.",
+          "Classify inquiries by sentiment and category.",
+          "Support template-based canned responses with dynamic personalization."
         ],
         "constraints": [
           "Synthetic demonstration data only.",
           "No automatic replies to real customers.",
-          "Protect customer information."
+          "Protect customer information.",
+          "Ensure sub-3-second latency for response generation."
         ],
         "deliverables": [
           "Basic customer support assistant.",
           "Reply generation functionality.",
-          "Simple demonstration interface."
+          "Simple demonstration interface.",
+          "REST API documentation and testing collection.",
+          "End-user agent review dashboard."
         ],
-        "timeline": "4 weeks",
-        "budget": "$5,000",
+        "timeline": "6 weeks",
+        "budget": "$8,500",
         "assumptions": [
           "Client will provide timely access to necessary knowledge base source files and systems.",
           "Project delivery is bound strictly to the defined timeline and specified constraints.",
@@ -63,17 +74,17 @@
           {
             "name": "objectives_not_empty",
             "passed": true,
-            "details": "Brief has 4 objective(s); package has 4."
+            "details": "Brief has 6 objective(s); package has 6."
           },
           {
             "name": "requirements_not_empty",
             "passed": true,
-            "details": "Brief has 4 requirement(s); package has 4."
+            "details": "Brief has 6 requirement(s); package has 6."
           },
           {
             "name": "deliverables_not_empty",
             "passed": true,
-            "details": "Brief has 3 deliverable(s); package has 3."
+            "details": "Brief has 5 deliverable(s); package has 5."
           },
           {
             "name": "requirements_coverage",
