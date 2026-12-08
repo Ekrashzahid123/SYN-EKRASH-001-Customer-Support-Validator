@@ -52,8 +52,8 @@ The synthetic brief represents an AI Customer Support Reply Assistant for **Nova
   1. Basic customer support assistant.
   2. Reply generation functionality.
   3. Simple demonstration interface.
-- **Timeline:** 4 weeks
-- **Budget:** $5,000
+- **Timeline:** 6 weeks
+- **Budget:** $8,500
 
 ## 5. API Endpoints
 
