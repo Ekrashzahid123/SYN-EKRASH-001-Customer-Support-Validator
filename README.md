@@ -33,25 +33,32 @@ SYN-EKRASH-001-Customer-Support-Validator/
 ## 4. Synthetic Brief Details (`SYN-EKRASH-001.json`)
 
 The synthetic brief represents an AI Customer Support Reply Assistant for **NovaTech Demo Solutions**:
-- **Description:** An AI-powered assistant designed to help customer support teams generate clear, professional responses to common customer questions.
-- **Objectives (4):**
+- **Description:** An advanced AI-powered assistant designed to assist customer support teams by generating clear, empathetic, and professional responses to inbound customer inquiries across multiple channels.
+- **Objectives (6):**
   1. Generate helpful customer support replies.
   2. Maintain a professional communication tone.
   3. Reduce manual response time.
   4. Support common customer inquiries.
-- **Requirements (4):**
+  5. Improve first-contact resolution rates.
+  6. Provide support agents with context-aware response suggestions.
+- **Requirements (6):**
   1. Accept customer questions.
   2. Generate relevant responses.
   3. Use simple and understandable language.
   4. Allow human review before sending replies.
-- **Constraints (3):**
+  5. Classify inquiries by sentiment and category.
+  6. Support template-based canned responses with dynamic personalization.
+- **Constraints (4):**
   1. Synthetic demonstration data only.
   2. No automatic replies to real customers.
   3. Protect customer information.
-- **Deliverables (3):**
+  4. Ensure sub-3-second latency for response generation.
+- **Deliverables (5):**
   1. Basic customer support assistant.
   2. Reply generation functionality.
   3. Simple demonstration interface.
+  4. REST API documentation and testing collection.
+  5. End-user agent review dashboard.
 - **Timeline:** 6 weeks
 - **Budget:** $8,500
 
@@ -117,10 +124,18 @@ curl http://localhost:8000/validate-case
 
 ### Individual Checks Evaluated:
 1. `required_fields_presence` – Passed (All required brief and package fields are present and non-empty).
-2. `objectives_not_empty` – Passed (Brief has 4 objective(s); package has 4).
-3. `requirements_not_empty` – Passed (Brief has 4 requirement(s); package has 4).
-4. `deliverables_not_empty` – Passed (Brief has 3 deliverable(s); package has 3).
+2. `objectives_not_empty` – Passed (Brief has 6 objective(s); package has 6).
+3. `requirements_not_empty` – Passed (Brief has 6 requirement(s); package has 6).
+4. `deliverables_not_empty` – Passed (Brief has 5 deliverable(s); package has 5).
 5. `requirements_coverage` – Passed (All original requirements are retained in the generated package).
 6. `deliverables_coverage` – Passed (All original deliverables are retained in the generated package).
 7. `project_details_consistency` – Passed (Project title, timeline, and budget match between brief and package).
 8. `no_information_loss` – Passed (All objectives and constraints are completely preserved without loss).
+
+### Generator Knowledge-Base Note
+Consistent with the Brief-to-Package Validation API (`generated_package.assumptions` recorded in `actual_result.json`), every generated package includes three baseline execution `assumptions`:
+- `"Client will provide timely access to necessary knowledge base source files and systems."`
+- `"Project delivery is bound strictly to the defined timeline and specified constraints."`
+- `"Scope additions outside listed deliverables require formal review and approval."`
+
+This knowledge-base source-access note is added as a standard baseline assumption across all generated packages and remains consistent with the 8-point validation checks without affecting scoring (`PASS`, score `100`).
